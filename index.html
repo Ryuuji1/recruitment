@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Recruitment Platform - Find Your Dream Job</title>
+    <meta name="description" content="Connect with top employers and land your dream job with our comprehensive recruitment platform.">
+    <meta name="keywords" content="job search, recruitment, career, employment">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">RecruitPro</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="process.html">Our Process</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="videos.html">Video Resources</a></li>
+                <li><a href="jobs.html">Job Listings</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="privacy.html">Data Privacy</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <h1>Find Your Dream Job Today</h1>
+            <p>Unlock your career potential with personalized job matching, expert guidance, and proven strategies that have helped thousands land their ideal roles.</p>
+            <button id="cta-signup">Sign Up Now</button>
+        </section>
+        <section id="testimonials">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial">
+                <img src="placeholder.jpg" alt="Client Photo">
+                <p>"This platform helped me land my dream job in just two weeks!"</p>
+                <div class="stars">★★★★★</div>
+                <cite>- John Doe</cite>
+            </div>
+            <!-- Add more testimonials -->
+        </section>
+        <section id="donation">
+            <h2>Support Our Platform</h2>
+            <p>Make a small donation to help us continue assisting job seekers.</p>
+            <button id="donate-btn">Donate Now</button>
+        </section>
+    </main>
+
+    <!-- Modal for Sign Up -->
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Get Started</h2>
+            <form id="user-form">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                
+                <label for="cv">Upload CV:</label>
+                <input type="file" id="cv" accept=".pdf,.doc,.docx" required>
+                
+                <label for="contact-method">Preferred Contact Method:</label>
+                <select id="contact-method" required>
+                    <option value="">Select...</option>
+                    <option value="phone">Phone Call</option>
+                    <option value="sms">SMS</option>
+                    <option value="viber">Viber</option>
+                    <option value="whatsapp">WhatsApp</option>
+                    <option value="messenger">Messenger</option>
+                    <option value="other">Other</option>
+                </select>
+                <input type="text" id="other-method" placeholder="Specify other method" style="display:none;">
+                
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Job Recruitment Platform. All rights reserved.</p>
+        <a href="privacy.html">Privacy Policy</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
